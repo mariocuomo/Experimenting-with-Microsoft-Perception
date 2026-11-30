@@ -3,7 +3,7 @@ Microsoft Perception brings agentic security to life with AI agents, multi-agent
 
 
 <div align="center">
-  <img src="https://github.com/mariocuomo/Experimenting-with-Microsoft-Perception/blob/main/img/all.png" width="200"> </img>
+  <img src="https://github.com/mariocuomo/Experimenting-with-Microsoft-Perception/blob/main/img/all.png" width="1000"> </img>
 </div>
 
 
