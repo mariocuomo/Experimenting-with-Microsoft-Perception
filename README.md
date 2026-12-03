@@ -9,9 +9,9 @@ Microsoft Perception brings agentic security to life with AI agents, multi-agent
 
 This repository contains some experiments I have done with Microsoft Perception using MCP Server and API
 
-- [Perception MCP Server](TBD)
-- [API](TBD)
-- [Scripts](TBD)
+- Perception MCP Server
+- API
+- [Scripts](https://github.com/mariocuomo/Experimenting-with-Microsoft-Perception/tree/main/scripts)
 
 
 > [!NOTE]  
