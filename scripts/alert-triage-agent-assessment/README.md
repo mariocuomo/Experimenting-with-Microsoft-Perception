@@ -1,7 +1,8 @@
 # Triage Agent Assessment
 
-
-![Dashboard overview](./dashboard/logo.png)
+<div align="center">
+  <img src="./dashboard/logo.png" width="200"> </img>
+</div>
 
 
 A community assessment tool to explore how Microsoft Perception's [Triage Agent](https://learn.microsoft.com/en-us/security/agentic-security/triage-agent) could relate to the alerts in your environment.
