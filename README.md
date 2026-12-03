@@ -11,6 +11,7 @@ This repository contains some experiments I have done with Microsoft Perception 
 
 - [Perception MCP Server](TBD)
 - [API](TBD)
+- [Scripts](TBD)
 
 
 > [!NOTE]  
